@@ -45,9 +45,9 @@ The **SD-WAN & SASE market** is projected to reach **$30-40B by 2028** (CAGR ~25
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Each badge links to the repo's stargazers page.*
+*Sorted by GitHub_Stars (descending). Each badge links to the repo's stargazers page.*
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | [![Headscale](https://img.shields.io/github/stars/juanfont/headscale?style=social&color=white)](https://github.com/juanfont/headscale/stargazers) **[Headscale](https://github.com/juanfont/headscale)** | 46,671 ⭐ | Self-hosted Tailscale control server enabling private WireGuard mesh SD-WANs across branches, clouds, and devices. |
 | [![NetBird](https://img.shields.io/github/stars/netbirdio/netbird?style=social&color=white)](https://github.com/netbirdio/netbird/stargazers) **[NetBird](https://github.com/netbirdio/netbird)** | 31,637 ⭐ | Zero-trust peer-to-peer overlay network and SD-WAN platform combining WireGuard encryption with centralized access control, SSO, and NAT traversal. |
@@ -71,7 +71,7 @@ The **SD-WAN & SASE market** is projected to reach **$30-40B by 2028** (CAGR ~25
 | [![VyOS](https://img.shields.io/github/stars/vyos/vyos?style=social&color=white)](https://github.com/vyos/vyos/stargazers) **[VyOS](https://github.com/vyos/vyos)** | 41 ⭐* | Enterprise-grade network OS and virtual router supporting BGP, OSPF, WireGuard, IPsec, VXLAN, QoS, and policy-based routing. |
 | [![flexiWAN](https://img.shields.io/github/stars/flexiwan/flexiwan?style=social&color=white)](https://github.com/flexiwan/flexiwan/stargazers) **[flexiWAN](https://github.com/flexiwan/flexiwan)** | 50 ⭐* | Modular open-source SD-WAN software architecture for vRouters and white-box CPEs with centralized management and dynamic routing. |
 
-> **Note:** Star counts fetched Dec 2026. VyOS and flexiWAN counts reflect GitHub mirrors; primary development may be on GitLab/self-hosted. *Indicates mirror/secondary repo.
+> **Note:** Stars_Counts fetched Dec 2026. VyOS and flexiWAN counts reflect GitHub mirrors; primary development may be on GitLab/self-hosted. *Indicates mirror/secondary repo.
 
 ### Additional Strong Open-Source Options
 
@@ -102,7 +102,7 @@ Combine these building blocks for a complete open-source SD-WAN stack:
 1. **Fork** the repo
 2. **Add/edit entries** in `README.md` (follow existing format: table rows for SaaS, badge + link for open-source)
 3. **Keep descriptions factual** — link to official sites, avoid marketing fluff
-4. **Update star counts** for open-source projects when making changes
+4. **Update Stars_Counts** for open-source projects when making changes
 5. **Open a PR** with a clear title and description
 
 ---
