@@ -1,0 +1,357 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+  <defs>
+    <!-- Gradient for background -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#161b22;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0d1117;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradient for title -->
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff" />
+      <stop offset="50%" style="stop-color:#a371f7" />
+      <stop offset="100%" style="stop-color:#f78166" />
+    </linearGradient>
+    
+    <!-- Gradient for subtitle -->
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b949e" />
+      <stop offset="100%" style="stop-color:#6e7681" />
+    </linearGradient>
+    
+    <!-- Glow filter for title -->
+    <filter id="titleGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Pulse animation for network nodes -->
+    <animate id="pulse1" attributeName="opacity" values="0.3;1;0.3" dur="3s" repeatCount="indefinite" />
+    <animate id="pulse2" attributeName="opacity" values="0.3;1;0.3" dur="3.5s" repeatCount="indefinite" begin="0.5s" />
+    <animate id="pulse3" attributeName="opacity" values="0.3;1;0.3" dur="4s" repeatCount="indefinite" begin="1s" />
+    <animate id="pulse4" attributeName="opacity" values="0.3;1;0.3" dur="3.2s" repeatCount="indefinite" begin="1.5s" />
+    <animate id="pulse5" attributeName="opacity" values="0.3;1;0.3" dur="3.8s" repeatCount="indefinite" begin="0.8s" />
+    <animate id="pulse6" attributeName="opacity" values="0.3;1;0.3" dur="4.2s" repeatCount="indefinite" begin="1.2s" />
+    <animate id="pulse7" attributeName="opacity" values="0.3;1;0.3" dur="3.3s" repeatCount="indefinite" begin="0.3s" />
+    <animate id="pulse8" attributeName="opacity" values="0.3;1;0.3" dur="3.7s" repeatCount="indefinite" begin="1.8s" />
+    
+    <!-- Flow animation for connections -->
+    <animateTransform id="flow1" attributeName="stroke-dashoffset" from="0" to="100" dur="2s" repeatCount="indefinite" />
+    <animateTransform id="flow2" attributeName="stroke-dashoffset" from="0" to="100" dur="2.5s" repeatCount="indefinite" />
+    <animateTransform id="flow3" attributeName="stroke-dashoffset" from="0" to="100" dur="1.8s" repeatCount="indefinite" />
+    <animateTransform id="flow4" attributeName="stroke-dashoffset" from="0" to="100" dur="2.2s" repeatCount="indefinite" />
+    
+    <!-- Floating particles -->
+    <radialGradient id="particleGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0" />
+    </radialGradient>
+    
+    <!-- Animated gradient for accent line -->
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff">
+        <animate attributeName="offset" values="0%;100%;0%" dur="4s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" style="stop-color:#a371f7">
+        <animate attributeName="offset" values="0%;100%;0%" dur="4s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" style="stop-color:#f78166">
+        <animate attributeName="offset" values="0%;100%;0%" dur="4s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="280" fill="url(#bgGradient)" />
+  
+  <!-- Subtle grid pattern -->
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#21262d" stroke-width="0.5" opacity="0.3"/>
+  </pattern>
+  <rect width="1200" height="280" fill="url(#grid)" />
+  
+  <!-- Animated network nodes (background) -->
+  <g opacity="0.4">
+    <!-- Row 1 nodes -->
+    <circle cx="100" cy="60" r="8" fill="#58a6ff">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="3s" repeatCount="indefinite" />
+      <animate attributeName="r" values="6;10;6" dur="3s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="220" cy="50" r="6" fill="#a371f7">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="3.5s" repeatCount="indefinite" begin="0.5s" />
+      <animate attributeName="r" values="4;8;4" dur="3.5s" repeatCount="indefinite" begin="0.5s" />
+    </circle>
+    <circle cx="340" cy="65" r="7" fill="#f78166">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="4s" repeatCount="indefinite" begin="1s" />
+      <animate attributeName="r" values="5;9;5" dur="4s" repeatCount="indefinite" begin="1s" />
+    </circle>
+    <circle cx="460" cy="55" r="6" fill="#3fb950">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="3.2s" repeatCount="indefinite" begin="1.5s" />
+      <animate attributeName="r" values="4;8;4" dur="3.2s" repeatCount="indefinite" begin="1.5s" />
+    </circle>
+    <circle cx="580" cy="60" r="7" fill="#d29922">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="3.8s" repeatCount="indefinite" begin="0.8s" />
+      <animate attributeName="r" values="5;9;5" dur="3.8s" repeatCount="indefinite" begin="0.8s" />
+    </circle>
+    <circle cx="700" cy="50" r="6" fill="#58a6ff">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="4.2s" repeatCount="indefinite" begin="1.2s" />
+      <animate attributeName="r" values="4;8;4" dur="4.2s" repeatCount="indefinite" begin="1.2s" />
+    </circle>
+    <circle cx="820" cy="65" r="7" fill="#a371f7">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="3.3s" repeatCount="indefinite" begin="0.3s" />
+      <animate attributeName="r" values="5;9;5" dur="3.3s" repeatCount="indefinite" begin="0.3s" />
+    </circle>
+    <circle cx="940" cy="55" r="6" fill="#f78166">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="3.7s" repeatCount="indefinite" begin="1.8s" />
+      <animate attributeName="r" values="4;8;4" dur="3.7s" repeatCount="indefinite" begin="1.8s" />
+    </circle>
+    <circle cx="1060" cy="60" r="7" fill="#3fb950">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="3.1s" repeatCount="indefinite" begin="0.6s" />
+      <animate attributeName="r" values="5;9;5" dur="3.1s" repeatCount="indefinite" begin="0.6s" />
+    </circle>
+    
+    <!-- Row 2 nodes -->
+    <circle cx="160" cy="200" r="6" fill="#58a6ff">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="3.4s" repeatCount="indefinite" begin="0.4s" />
+      <animate attributeName="r" values="4;8;4" dur="3.4s" repeatCount="indefinite" begin="0.4s" />
+    </circle>
+    <circle cx="280" cy="210" r="7" fill="#a371f7">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="3.9s" repeatCount="indefinite" begin="0.9s" />
+      <animate attributeName="r" values="5;9;5" dur="3.9s" repeatCount="indefinite" begin="0.9s" />
+    </circle>
+    <circle cx="400" cy="195" r="6" fill="#f78166">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="3.6s" repeatCount="indefinite" begin="1.4s" />
+      <animate attributeName="r" values="4;8;4" dur="3.6s" repeatCount="indefinite" begin="1.4s" />
+    </circle>
+    <circle cx="520" cy="205" r="7" fill="#3fb950">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="3.3s" repeatCount="indefinite" begin="0.7s" />
+      <animate attributeName="r" values="5;9;5" dur="3.3s" repeatCount="indefinite" begin="0.7s" />
+    </circle>
+    <circle cx="640" cy="190" r="6" fill="#d29922">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="4.1s" repeatCount="indefinite" begin="1.1s" />
+      <animate attributeName="r" values="4;8;4" dur="4.1s" repeatCount="indefinite" begin="1.1s" />
+    </circle>
+    <circle cx="760" cy="200" r="7" fill="#58a6ff">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="3.5s" repeatCount="indefinite" begin="0.2s" />
+      <animate attributeName="r" values="5;9;5" dur="3.5s" repeatCount="indefinite" begin="0.2s" />
+    </circle>
+    <circle cx="880" cy="210" r="6" fill="#a371f7">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="3.8s" repeatCount="indefinite" begin="1.6s" />
+      <animate attributeName="r" values="4;8;4" dur="3.8s" repeatCount="indefinite" begin="1.6s" />
+    </circle>
+    <circle cx="1000" cy="195" r="7" fill="#f78166">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="3.2s" repeatCount="indefinite" begin="0.5s" />
+      <animate attributeName="r" values="5;9;5" dur="3.2s" repeatCount="indefinite" begin="0.5s" />
+    </circle>
+  </g>
+  
+  <!-- Animated connections between nodes -->
+  <g stroke="url(#accentGradient)" stroke-width="1.5" fill="none" opacity="0.3" stroke-dasharray="10,10">
+    <path d="M100,60 Q160,55 220,50">
+      <animateTransform attributeName="stroke-dashoffset" from="0" to="20" dur="2s" repeatCount="indefinite" />
+    </path>
+    <path d="M220,50 Q280,55 340,65">
+      <animateTransform attributeName="stroke-dashoffset" from="0" to="20" dur="2.5s" repeatCount="indefinite" />
+    </path>
+    <path d="M340,65 Q400,60 460,55">
+      <animateTransform attributeName="stroke-dashoffset" from="0" to="20" dur="1.8s" repeatCount="indefinite" />
+    </path>
+    <path d="M460,55 Q520,57 580,60">
+      <animateTransform attributeName="stroke-dashoffset" from="0" to="20" dur="2.2s" repeatCount="indefinite" />
+    </path>
+    <path d="M580,60 Q640,55 700,50">
+      <animateTransform attributeName="stroke-dashoffset" from="0" to="20" dur="2s" repeatCount="indefinite" />
+    </path>
+    <path d="M700,50 Q760,52 820,65">
+      <animateTransform attributeName="stroke-dashoffset" from="0" to="20" dur="2.5s" repeatCount="indefinite" />
+    </path>
+    <path d="M820,65 Q880,60 940,55">
+      <animateTransform attributeName="stroke-dashoffset" from="0" to="20" dur="1.8s" repeatCount="indefinite" />
+    </path>
+    <path d="M940,55 Q1000,57 1060,60">
+      <animateTransform attributeName="stroke-dashoffset" from="0" to="20" dur="2.2s" repeatCount="indefinite" />
+    </path>
+    
+    <!-- Cross connections -->
+    <path d="M100,60 Q130,130 160,200" stroke-width="1" opacity="0.2">
+      <animateTransform attributeName="stroke-dashoffset" from="0" to="20" dur="3s" repeatCount="indefinite" />
+    </path>
+    <path d="M340,65 Q370,130 400,195" stroke-width="1" opacity="0.2">
+      <animateTransform attributeName="stroke-dashoffset" from="0" to="20" dur="3.5s" repeatCount="indefinite" />
+    </path>
+    <path d="M580,60 Q610,125 640,190" stroke-width="1" opacity="0.2">
+      <animateTransform attributeName="stroke-dashoffset" from="0" to="20" dur="3.2s" repeatCount="indefinite" />
+    </path>
+    <path d="M820,65 Q850,130 880,210" stroke-width="1" opacity="0.2">
+      <animateTransform attributeName="stroke-dashoffset" from="0" to="20" dur="3.8s" repeatCount="indefinite" />
+    </path>
+    <path d="M1060,60 Q1030,125 1000,195" stroke-width="1" opacity="0.2">
+      <animateTransform attributeName="stroke-dashoffset" from="0" to="20" dur="2.8s" repeatCount="indefinite" />
+    </path>
+    
+    <!-- Bottom row connections -->
+    <path d="M160,200 Q220,205 280,210" stroke-width="1.5" opacity="0.3">
+      <animateTransform attributeName="stroke-dashoffset" from="0" to="20" dur="2s" repeatCount="indefinite" />
+    </path>
+    <path d="M280,210 Q340,202 400,195" stroke-width="1.5" opacity="0.3">
+      <animateTransform attributeName="stroke-dashoffset" from="0" to="20" dur="2.5s" repeatCount="indefinite" />
+    </path>
+    <path d="M400,195 Q460,200 520,205" stroke-width="1.5" opacity="0.3">
+      <animateTransform attributeName="stroke-dashoffset" from="0" to="20" dur="1.8s" repeatCount="indefinite" />
+    </path>
+    <path d="M520,205 Q580,197 640,190" stroke-width="1.5" opacity="0.3">
+      <animateTransform attributeName="stroke-dashoffset" from="0" to="20" dur="2.2s" repeatCount="indefinite" />
+    </path>
+    <path d="M640,190 Q700,195 760,200" stroke-width="1.5" opacity="0.3">
+      <animateTransform attributeName="stroke-dashoffset" from="0" to="20" dur="2s" repeatCount="indefinite" />
+    </path>
+    <path d="M760,200 Q820,205 880,210" stroke-width="1.5" opacity="0.3">
+      <animateTransform attributeName="stroke-dashoffset" from="0" to="20" dur="2.5s" repeatCount="indefinite" />
+    </path>
+    <path d="M880,210 Q940,202 1000,195" stroke-width="1.5" opacity="0.3">
+      <animateTransform attributeName="stroke-dashoffset" from="0" to="20" dur="1.8s" repeatCount="indefinite" />
+    </path>
+  </g>
+  
+  <!-- Floating particles -->
+  <g fill="url(#particleGlow)">
+    <circle cx="80" cy="100" r="2">
+      <animate attributeName="cy" values="100;60;100" dur="6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.6;0" dur="6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="200" cy="120" r="1.5">
+      <animate attributeName="cy" values="120;80;120" dur="5s" repeatCount="indefinite" begin="1s" />
+      <animate attributeName="opacity" values="0;0.5;0" dur="5s" repeatCount="indefinite" begin="1s" />
+    </circle>
+    <circle cx="320" cy="90" r="2">
+      <animate attributeName="cy" values="90;50;90" dur="7s" repeatCount="indefinite" begin="0.5s" />
+      <animate attributeName="opacity" values="0;0.6;0" dur="7s" repeatCount="indefinite" begin="0.5s" />
+    </circle>
+    <circle cx="440" cy="110" r="1.5">
+      <animate attributeName="cy" values="110;70;110" dur="5.5s" repeatCount="indefinite" begin="1.5s" />
+      <animate attributeName="opacity" values="0;0.5;0" dur="5.5s" repeatCount="indefinite" begin="1.5s" />
+    </circle>
+    <circle cx="560" cy="95" r="2">
+      <animate attributeName="cy" values="95;55;95" dur="6.5s" repeatCount="indefinite" begin="0.8s" />
+      <animate attributeName="opacity" values="0;0.6;0" dur="6.5s" repeatCount="indefinite" begin="0.8s" />
+    </circle>
+    <circle cx="680" cy="115" r="1.5">
+      <animate attributeName="cy" values="115;75;115" dur="5.8s" repeatCount="indefinite" begin="1.2s" />
+      <animate attributeName="opacity" values="0;0.5;0" dur="5.8s" repeatCount="indefinite" begin="1.2s" />
+    </circle>
+    <circle cx="800" cy="85" r="2">
+      <animate attributeName="cy" values="85;45;85" dur="6.2s" repeatCount="indefinite" begin="0.3s" />
+      <animate attributeName="opacity" values="0;0.6;0" dur="6.2s" repeatCount="indefinite" begin="0.3s" />
+    </circle>
+    <circle cx="920" cy="105" r="1.5">
+      <animate attributeName="cy" values="105;65;105" dur="5.3s" repeatCount="indefinite" begin="1.8s" />
+      <animate attributeName="opacity" values="0;0.5;0" dur="5.3s" repeatCount="indefinite" begin="1.8s" />
+    </circle>
+    <circle cx="1040" cy="90" r="2">
+      <animate attributeName="cy" values="90;50;90" dur="6.8s" repeatCount="indefinite" begin="0.6s" />
+      <animate attributeName="opacity" values="0;0.6;0" dur="6.8s" repeatCount="indefinite" begin="0.6s" />
+    </circle>
+    <circle cx="1160" cy="110" r="1.5">
+      <animate attributeName="cy" values="110;70;110" dur="5.1s" repeatCount="indefinite" begin="1.4s" />
+      <animate attributeName="opacity" values="0;0.5;0" dur="5.1s" repeatCount="indefinite" begin="1.4s" />
+    </circle>
+    
+    <!-- Second row particles -->
+    <circle cx="120" cy="160" r="1.5">
+      <animate attributeName="cy" values="160;130;160" dur="5.5s" repeatCount="indefinite" begin="0.4s" />
+      <animate attributeName="opacity" values="0;0.5;0" dur="5.5s" repeatCount="indefinite" begin="0.4s" />
+    </circle>
+    <circle cx="240" cy="180" r="2">
+      <animate attributeName="cy" values="180;140;180" dur="6s" repeatCount="indefinite" begin="0.9s" />
+      <animate attributeName="opacity" values="0;0.6;0" dur="6s" repeatCount="indefinite" begin="0.9s" />
+    </circle>
+    <circle cx="360" cy="150" r="1.5">
+      <animate attributeName="cy" values="150;110;150" dur="5.8s" repeatCount="indefinite" begin="1.4s" />
+      <animate attributeName="opacity" values="0;0.5;0" dur="5.8s" repeatCount="indefinite" begin="1.4s" />
+    </circle>
+    <circle cx="480" cy="170" r="2">
+      <animate attributeName="cy" values="170;130;170" dur="6.2s" repeatCount="indefinite" begin="0.7s" />
+      <animate attributeName="opacity" values="0;0.6;0" dur="6.2s" repeatCount="indefinite" begin="0.7s" />
+    </circle>
+    <circle cx="600" cy="155" r="1.5">
+      <animate attributeName="cy" values="155;115;155" dur="5.3s" repeatCount="indefinite" begin="1.1s" />
+      <animate attributeName="opacity" values="0;0.5;0" dur="5.3s" repeatCount="indefinite" begin="1.1s" />
+    </circle>
+    <circle cx="720" cy="165" r="2">
+      <animate attributeName="cy" values="165;125;165" dur="6.5s" repeatCount="indefinite" begin="0.2s" />
+      <animate attributeName="opacity" values="0;0.6;0" dur="6.5s" repeatCount="indefinite" begin="0.2s" />
+    </circle>
+    <circle cx="840" cy="175" r="1.5">
+      <animate attributeName="cy" values="175;135;175" dur="5.7s" repeatCount="indefinite" begin="1.6s" />
+      <animate attributeName="opacity" values="0;0.5;0" dur="5.7s" repeatCount="indefinite" begin="1.6s" />
+    </circle>
+    <circle cx="960" cy="155" r="2">
+      <animate attributeName="cy" values="155;115;155" dur="6.1s" repeatCount="indefinite" begin="0.5s" />
+      <animate attributeName="opacity" values="0;0.6;0" dur="6.1s" repeatCount="indefinite" begin="0.5s" />
+    </circle>
+    <circle cx="1080" cy="165" r="1.5">
+      <animate attributeName="cy" values="165;125;165" dur="5.9s" repeatCount="indefinite" begin="1.3s" />
+      <animate attributeName="opacity" values="0;0.5;0" dur="5.9s" repeatCount="indefinite" begin="1.3s" />
+    </circle>
+  </g>
+  
+  <!-- Accent line at top -->
+  <rect x="0" y="0" width="1200" height="3" fill="url(#accentGradient)" />
+  
+  <!-- Accent line at bottom -->
+  <rect x="0" y="277" width="1200" height="3" fill="url(#accentGradient)" />
+  
+  <!-- Title -->
+  <text x="600" y="125" 
+        font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" 
+        font-size="42" 
+        font-weight="700" 
+        fill="url(#titleGradient)" 
+        text-anchor="middle" 
+        filter="url(#titleGlow)"
+        dominant-baseline="middle">
+    Awesome SD-WAN 🌐
+  </text>
+  
+  <!-- Subtitle -->
+  <text x="600" y="175" 
+        font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" 
+        font-size="18" 
+        font-weight="400" 
+        fill="url(#subtitleGradient)" 
+        text-anchor="middle" 
+        dominant-baseline="middle">
+    Curated SaaS Platforms &amp; Open-Source Projects for Software-Defined Wide Area Networks
+  </text>
+  
+  <!-- Tech tags -->
+  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" text-anchor="middle">
+    <text x="450" y="225" fill="#58a6ff" opacity="0.8">WireGuard</text>
+    <text x="530" y="225" fill="#8b949e" opacity="0.5">•</text>
+    <text x="550" y="225" fill="#a371f7" opacity="0.8">Zero-Trust</text>
+    <text x="635" y="225" fill="#8b949e" opacity="0.5">•</text>
+    <text x="655" y="225" fill="#f78166" opacity="0.8">SASE</text>
+    <text x="710" y="225" fill="#8b949e" opacity="0.5">•</text>
+    <text x="730" y="225" fill="#3fb950" opacity="0.8">Multi-Cloud</text>
+    <text x="805" y="225" fill="#8b949e" opacity="0.5">•</text>
+    <text x="825" y="225" fill="#d29922" opacity="0.8">Dynamic Routing</text>
+  </g>
+  
+  <!-- Version badge -->
+  <g>
+    <rect x="950" y="210" width="100" height="24" rx="12" fill="#21262d" stroke="#30363d" stroke-width="1" />
+    <text x="1000" y="227" 
+          font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" 
+          font-size="11" 
+          font-weight="600" 
+          fill="#8b949e" 
+          text-anchor="middle" 
+          dominant-baseline="middle">
+      v2026.12
+    </text>
+  </g>
+</svg>
